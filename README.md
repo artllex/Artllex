@@ -1,4 +1,4 @@
-#  Artllex
+#  artllex
 
 ### Data Scientist · Independent Software Developer & Systems Researcher
 
