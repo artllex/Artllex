@@ -53,7 +53,7 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 
 ### VS Code
 
-**Python Project Creator** helps you set up and extend Python projects in VS Code, from simple scripts to data science and machine learning. [Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=artllex.python-project-creator)
+**[Python Project Creator](https://github.com/artllex/python-project-creator)** helps you set up and extend Python projects in VS Code, from simple scripts to data science and machine learning. [Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=artllex.python-project-creator)
 
 ### Windhawk
 
