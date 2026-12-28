@@ -75,3 +75,9 @@ A routing editor for MIDI scenes, splits and transposition. It detects Windows M
 ### Open source contributions
 
 [Windhawk Mods](https://github.com/artllex/WindhawkMods) — My fork of the [Windhawk mod collection](https://github.com/ramensoftware/windhawk-mods) for contributing changes.
+
+
+---
+
+*Curiositas infinita, vires finitae.*  
+*Quod me impedit, ad inveniendum impellit.*
