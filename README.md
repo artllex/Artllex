@@ -1,5 +1,17 @@
 # Artllex
 
+### Data Scientist · Independent Software Developer & Systems Researcher
+
+**My curiosity knows no limits — my capabilities do.**  
+**What I cannot do *yet* teaches me what to invent.**
+
+I'm fascinated by the nature of reality — mathematics, physics, information, knowledge — and humanity.  
+And then there's music.
+
+I want to discover just how far an individual can go with the right knowledge, mindset and tools. That's why I build systems that expand our ability to learn, explore and create. The age of AI makes this pursuit even more exciting.
+
+---
+
 [Applications](#applications) · [Extensions](#extensions) · [VST Workstation](#vst-workstation) · [Fixes & Contributions](#fixes--contributions)
 
 ## Applications
