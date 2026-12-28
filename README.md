@@ -30,7 +30,6 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 | [Codex Meter](https://github.com/artllex/CodexMeter) | Shows Codex usage and reset times in the Windows taskbar and system tray. |
 | [BatteryGuard](https://github.com/artllex/BatteryGuard) | Alerts you when your laptop battery crosses a charge threshold. |
 | [ThermoSaver](https://github.com/artllex/ThermoSaver) | Monitors CPU temperature on laptops with a Flydigi BS3 Pro cooler. |
-| [AHK Symbols and Snippets](https://github.com/artllex/AHKSymbolsAndSnippets) | Adds keyboard shortcuts for symbols and text snippets with AutoHotkey v2. |
 
 ## Extensions
 
@@ -59,6 +58,10 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 ### Windows Explorer
 
 **[RightClick Web Search](https://github.com/artllex/RightClickWebSearch)** adds Google and YouTube searches for file and folder names to the Windows 11 context menu. [GitHub Releases](https://github.com/artllex/RightClickWebSearch/releases)
+
+### AutoHotkey
+
+**[AHK Symbols and Snippets](https://github.com/artllex/AHKSymbolsAndSnippets)** is an AutoHotkey v2 script that adds keyboard shortcuts for symbols, Greek letters and code snippets in SQL, Python and Markdown.
 
 ## VST Workstation
 
