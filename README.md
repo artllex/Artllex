@@ -1,7 +1,5 @@
 # Artllex
 
-I build Windows applications, browser extensions and tools for music production.
-
 [Applications](#applications) · [Extensions](#extensions) · [VST Workstation](#vst-workstation) · [Fixes & Contributions](#fixes--contributions)
 
 ## Applications
