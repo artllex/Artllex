@@ -51,6 +51,10 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 | [Onet Post Companion](https://github.com/artllex/OnetPostCompanion) | Navigate Onet Mail with the keyboard and manage multiple messages at once. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onet-post-companion/) |
 | SeatKeeper | Remember favorite seats at cinemas in Poland. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/seatkeeper/) |
 
+### VS Code
+
+**Python Project Creator** helps you set up and extend Python projects in VS Code, from simple scripts to data science and machine learning. [Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=artllex.python-project-creator)
+
 ### Windhawk
 
 **[Taskbar Split](https://github.com/artllex/TaskbarSplit)** separates running apps from closed pinned apps on the Windows 11 taskbar. [Install from Windhawk](https://windhawk.net/mods/taskbar-split)
