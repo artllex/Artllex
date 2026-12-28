@@ -2,8 +2,6 @@
 
 ### Data Scientist · Independent Software Developer & Systems Researcher
 
-Business-focused Senior Data Scientist with 5 years of experience across statistics, ML, AI, OLAP-BI & system dev. Experienced in owning analytics domains, leading end-to-end projects and supporting business decision-making.
-
 **My curiosity knows no limits — my capabilities do.**  
 **What I cannot do *yet* teaches me what to invent.**
 
@@ -12,6 +10,8 @@ And then there's music.
 
 I want to discover just how far an individual can go with the right knowledge, mindset and tools. That's why I build systems that expand our ability to learn, explore and create. The age of AI makes this pursuit even more exciting.
 
+---
+Business-focused Senior Data Scientist with 5 years of experience across statistics, ML, AI, OLAP-BI & system dev. Experienced in owning analytics domains, leading end-to-end projects and supporting business decision-making.
 ---
 
 [Applications](#applications) · [Extensions](#extensions) · [VST Workstation](#vst-workstation) · [Fixes & Contributions](#fixes--contributions)
