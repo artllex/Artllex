@@ -16,7 +16,27 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 
 ---
 
-[Applications](#applications) · [Extensions](#extensions) · [VST Workstation](#vst-workstation) · [Fixes & Contributions](#fixes--contributions)
+[Data Science](#data-science) · [Applications](#applications) · [Extensions](#extensions) · [VST Workstation](#vst-workstation) · [Fixes & Contributions](#fixes--contributions)
+
+## Data Science
+
+### Entity Resolution
+
+**[Household Entity Resolution Algorithm](https://github.com/artllex/HouseholdEntityResolutionAlgorithm)**
+
+When do two customer records belong to the same household? This reconstruction uses nine matching rules and records the evidence behind each link. A Python example shows how shared phone numbers can change the result. A PySpark implementation checks the same matching rules on synthetic records.
+
+### Statistical Learning & Preprocessing · Custom Transformers
+
+| Project | What it does |
+| --- | --- |
+| [PowerStabilizer](https://github.com/artllex/PowerStabilizer) | Selects a transformation from a fitted distribution or estimates Box–Cox or Yeo–Johnson parameters. Includes a distfit example. |
+| [OutlierScaler](https://github.com/artllex/OutlierScaler) | Fits candidate distributions with distfit to scale or clip extreme values in each feature. |
+| [CollinearityCleaner](https://github.com/artllex/CollinearityCleaner) | Uses VIF to find redundant features and compares Gini impurity or entropy to decide which one to keep. |
+| [Imputer](https://github.com/artllex/Imputer) | Selects predictors for predictive mean matching with LightGBM and recursive feature elimination. |
+| [ClassResampler](https://github.com/artllex/ClassResampler) | Chooses SMOTE or SMOTENC for training data and leaves validation rows unchanged. |
+| [EncoderSelector](https://github.com/artllex/EncoderSelector) | Groups categorical features by cardinality for one-hot or target encoding. |
+| [CatTargetEncoder](https://github.com/artllex/CatTargetEncoder) | Preserves pandas labels and row indexes when wrapping a target encoder. |
 
 ## Applications
 
