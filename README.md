@@ -26,6 +26,13 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 
 When do two customer records belong to the same household? This reconstruction uses nine matching rules and records the evidence behind each link. A Python example shows how shared phone numbers can change the result. A PySpark implementation checks the same matching rules on synthetic records.
 
+### Segmentation & Model Monitoring
+
+| Project | What it does |
+| --- | --- |
+| [Cluster Profiler](https://github.com/artllex/ClusterProfiler) | Selects the number of clusters by silhouette score and explains what distinguishes each group using Cohen’s d, category lift and KL divergence. |
+| [Population Stability Index (PSI)](https://github.com/artllex/PopulationStabilityIndex) | Tracks numeric and categorical drift over rolling windows, identifies which buckets drive the change and reports ROC AUC by segment. |
+
 ### Statistical Learning & Preprocessing · Custom Transformers
 
 | Project | What it does |
