@@ -6,7 +6,7 @@ I build Windows applications, browser extensions and tools for music production.
 
 ## Applications
 
-- **[Codex Vault](https://github.com/Artllex/codex-vault)** — Manage API keys and passwords on Windows with a desktop app and CLI.
+- **[Codex Vault](https://github.com/Artllex/CodexVault)** — Manage API keys and passwords on Windows with a desktop app and CLI.
 - **[Notarium](https://github.com/Artllex/Notarium)** — A desktop workspace for writing and organizing notes. *In development.*
 
 ### Utilities
@@ -14,9 +14,9 @@ I build Windows applications, browser extensions and tools for music production.
 | Project | What it does |
 | --- | --- |
 | [Codex Meter](https://github.com/Artllex/CodexMeter) | Shows Codex usage and reset times in the Windows taskbar and system tray. |
-| [BatteryGuard](https://github.com/Artllex/battery-guard) | Alerts you when your laptop battery crosses a charge threshold. |
+| [BatteryGuard](https://github.com/Artllex/BatteryGuard) | Alerts you when your laptop battery crosses a charge threshold. |
 | [ThermoSaver](https://github.com/Artllex/ThermoSaver) | Monitors CPU temperature on laptops with a Flydigi BS3 Pro cooler. |
-| [AHK Symbols and Snippets](https://github.com/Artllex/AHK-Symbols-and-Snippets) | Adds keyboard shortcuts for symbols and text snippets with AutoHotkey v2. |
+| [AHK Symbols and Snippets](https://github.com/Artllex/AHKSymbolsAndSnippets) | Adds keyboard shortcuts for symbols and text snippets with AutoHotkey v2. |
 
 ## Extensions
 
@@ -35,20 +35,20 @@ I build Windows applications, browser extensions and tools for music production.
 | Project | What it does | Get it |
 | --- | --- | --- |
 | [FluidPilot](https://github.com/Artllex/FluidPilot) | Set playback loops, preview the timeline and export clips in Fluid Player. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fluidpilot/) |
-| [Onet Post Companion](https://github.com/Artllex/onet-post-companion) | Navigate Onet Mail with the keyboard and manage multiple messages at once. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onet-post-companion/) |
+| [Onet Post Companion](https://github.com/Artllex/OnetPostCompanion) | Navigate Onet Mail with the keyboard and manage multiple messages at once. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onet-post-companion/) |
 | SeatKeeper | Remember favorite seats at cinemas in Poland. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/seatkeeper/) |
 
 ### Windhawk
 
-**[Taskbar Split](https://github.com/Artllex/taskbar-split)** separates running apps from closed pinned apps on the Windows 11 taskbar. [Install from Windhawk](https://windhawk.net/mods/taskbar-split)
+**[Taskbar Split](https://github.com/Artllex/TaskbarSplit)** separates running apps from closed pinned apps on the Windows 11 taskbar. [Install from Windhawk](https://windhawk.net/mods/taskbar-split)
 
 ### Windows Explorer
 
-**[RightClick Web Search](https://github.com/Artllex/rightclick-web-search)** adds Google and YouTube searches for file and folder names to the Windows 11 context menu. [GitHub Releases](https://github.com/Artllex/rightclick-web-search/releases)
+**[RightClick Web Search](https://github.com/Artllex/RightClickWebSearch)** adds Google and YouTube searches for file and folder names to the Windows 11 context menu. [GitHub Releases](https://github.com/Artllex/RightClickWebSearch/releases)
 
 ## VST Workstation
 
-**[MIDI Patchline](https://github.com/Artllex/midi-patchline)** · *Prototype*  
+**[MIDI Patchline](https://github.com/Artllex/MidiPatchline)** · *Prototype*  
 A routing editor for MIDI scenes, splits and transposition. It detects Windows MIDI ports and simulates message delivery.
 
 ## Fixes & Contributions
@@ -60,4 +60,4 @@ A routing editor for MIDI scenes, splits and transposition. It detects Windows M
 
 ### Open source contributions
 
-[Windhawk Mods](https://github.com/Artllex/windhawk-mods) — My fork of the [Windhawk mod collection](https://github.com/ramensoftware/windhawk-mods) for contributing changes.
+[Windhawk Mods](https://github.com/Artllex/WindhawkMods) — My fork of the [Windhawk mod collection](https://github.com/ramensoftware/windhawk-mods) for contributing changes.
