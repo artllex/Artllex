@@ -49,11 +49,19 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 | --- | --- | --- |
 | [FluidPilot](https://github.com/artllex/FluidPilot) | Set playback loops, preview the timeline and export clips in Fluid Player. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fluidpilot/) |
 | [Onet Post Companion](https://github.com/artllex/OnetPostCompanion) | Navigate Onet Mail with the keyboard and manage multiple messages at once. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onet-post-companion/) |
-| SeatKeeper | Remember favorite seats at cinemas in Poland. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/seatkeeper/) |
+| [SeatKeeper](https://github.com/artllex/cinema-favourite-seats) | Remember favorite seats at cinemas in Poland. | [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/seatkeeper/) |
 
 ### VS Code
 
 **[Python Project Creator](https://github.com/artllex/python-project-creator)** helps you set up and extend Python projects in VS Code, from simple scripts to data science and machine learning. [Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=artllex.python-project-creator)
+
+### Codex
+
+**[Word Live](https://github.com/artllex/word-live)** lets Codex edit and format open Microsoft Word documents through a local Windows bridge. [Pre-release](https://github.com/artllex/word-live/releases)
+
+### Terminal
+
+**[Terminal Command Tools](https://github.com/artllex/terminal-command-tools)** lets you select and copy individual commands or their output in Windows Terminal and WezTerm, including over SSH. [GitHub Releases](https://github.com/artllex/terminal-command-tools/releases)
 
 ### Windhawk
 
@@ -78,6 +86,10 @@ A routing editor for MIDI scenes, splits and transposition. It detects Windows M
 
 - [altgr-fix](https://github.com/artllex/altgr-fix) — Workaround for an AltGr and mouse-click conflict in ChatGPT for Windows.
 - [taskbar-thermals-fix](https://github.com/artllex/taskbar-thermals-fix) — Independent fixes for Taskbar Thermals visibility, GPU power use and screen capture.
+
+### Modified applications
+
+**[Clipcat](https://github.com/artllex/Clipcat)** is a modified version of [Clipcat for Windows](https://github.com/clipcat-app/clipcat-windows). It improves network detection, pastes photos into Paint or ChatGPT and saves them to the active File Explorer folder. [GitHub Releases](https://github.com/artllex/Clipcat/releases)
 
 ### Open source contributions
 
