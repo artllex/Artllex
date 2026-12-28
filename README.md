@@ -1,4 +1,4 @@
-#  Artllex – Arkadiusz Pajda
+#  Artllex (Arkadiusz Pajda)
 
 ### Data Scientist · Independent Software Developer & Systems Researcher
 
