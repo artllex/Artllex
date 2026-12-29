@@ -22,13 +22,13 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 
 ### Business Models
 
-Three runnable reconstructions with synthetic data.
+Original training scripts and a Quarto notebook. Each repository also includes a separate synthetic example.
 
 | Project | Business question | Method |
 | --- | --- | --- |
-| [Customer Return Prediction](https://github.com/artllex/CustomerReturnPrediction) | How likely is a repeat purchase? | Calibrated LightGBM |
-| [Time to Next Purchase](https://github.com/artllex/TimeToNextPurchase) | When do returning customers buy again? | Conditional XGBoost regression |
-| [Contact Uplift](https://github.com/artllex/ContactUplift) | When does a call justify its cost? | Cross-fitted X-Learner and incremental value |
+| [Customer Return Prediction](https://github.com/artllex/CustomerReturnPrediction/blob/main/train_model_return.py) | How likely is a repeat purchase? | Calibrated LightGBM |
+| [Time to Next Purchase](https://github.com/artllex/TimeToNextPurchase/blob/main/train_model_return_pycaret.py) | When do returning customers buy again? | Conditional XGBoost regression |
+| [Contact Uplift](https://github.com/artllex/ContactUplift/blob/main/uplift.qmd) | How does the estimated value of successful contact vary by customer? | Cross-fitted X-Learner and incremental value |
 
 ### Entity Resolution
 
