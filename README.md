@@ -41,6 +41,7 @@ When do two customer records belong to the same household? This reconstruction u
 
 | Project | What it does |
 | --- | --- |
+| [Embedding Comparison](https://github.com/artllex/EmbeddingComparison) | Compares two datasets in one UMAP or t-SNE projection and filters segments without changing the map. |
 | [Cluster Profiler](https://github.com/artllex/ClusterProfiler) | Selects the number of clusters by silhouette score and explains what distinguishes each group using Cohen’s d, category lift and KL divergence. |
 | [Population Stability Index (PSI)](https://github.com/artllex/PopulationStabilityIndex) | Tracks numeric and categorical drift over rolling windows, identifies which buckets drive the change and reports ROC AUC by segment. |
 
