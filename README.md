@@ -22,10 +22,11 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 
 ### Business Models
 
-Original training scripts and a Quarto notebook. Each repository also includes a separate synthetic example.
+Original Python and R analyses. The three Python projects also include separate synthetic examples.
 
 | Project | Business question | Method |
 | --- | --- | --- |
+| [CLV · BTYD](https://github.com/artllex/CLV-BTYD) | How often will customers buy again without an explicit cancellation event? | Buy Till You Die models and cohort analysis in R |
 | [Customer Return Prediction](https://github.com/artllex/CustomerReturnPrediction/blob/main/train_model_return.py) | How likely is a repeat purchase? | Calibrated LightGBM |
 | [Time to Next Purchase](https://github.com/artllex/TimeToNextPurchase/blob/main/train_model_return_pycaret.py) | When do returning customers buy again? | Conditional XGBoost regression |
 | [Contact Uplift](https://github.com/artllex/ContactUplift/blob/main/uplift.qmd) | How does the estimated value of successful contact vary by customer? | Cross-fitted X-Learner and incremental value |
