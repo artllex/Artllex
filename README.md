@@ -20,6 +20,16 @@ Business-focused Senior Data Scientist with 5 years of experience across statist
 
 ## Data Science
 
+### Business Models
+
+Three runnable reconstructions with synthetic data.
+
+| Project | Business question | Method |
+| --- | --- | --- |
+| [Customer Return Prediction](https://github.com/artllex/CustomerReturnPrediction) | How likely is a repeat purchase? | Calibrated LightGBM |
+| [Time to Next Purchase](https://github.com/artllex/TimeToNextPurchase) | When do returning customers buy again? | Conditional XGBoost regression |
+| [Contact Uplift](https://github.com/artllex/ContactUplift) | When does a call justify its cost? | Cross-fitted X-Learner and incremental value |
+
 ### Entity Resolution
 
 **[Household Entity Resolution Algorithm](https://github.com/artllex/HouseholdEntityResolutionAlgorithm)**
