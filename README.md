@@ -1,6 +1,6 @@
 #  artllex
 
-### Data Scientist · Independent Software Developer & Systems Researcher
+### Data Scientist · Independent Systems Researcher & Developer
 
 **My curiosity knows no limits — my capabilities do.**  
 **What I cannot do *yet* teaches me what to invent.**
