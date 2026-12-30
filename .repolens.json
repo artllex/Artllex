@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "owner": "artllex",
+  "groups": {
+    "Data Science": {
+      "icon": "chart-column",
+      "color": "violet",
+      "repositories": []
+    },
+    "Data Science/Business Models": {
+      "icon": "chart-pie",
+      "color": "violet",
+      "repositories": [
+        "CLV-BTYD",
+        "ContactUplift",
+        "CustomerReturnPrediction",
+        "TimeToNextPurchase"
+      ]
+    },
+    "Data Science/Entity Resolution": {
+      "icon": "network",
+      "color": "violet",
+      "repositories": [
+        "HouseholdEntityResolutionAlgorithm"
+      ]
+    },
+    "Data Science/Segmentation & Model Monitoring": {
+      "icon": "chart-column",
+      "color": "violet",
+      "repositories": [
+        "ClusterProfiler",
+        "EmbeddingComparison",
+        "PopulationStabilityIndex"
+      ]
+    },
+    "Data Science/Custom Transformers": {
+      "icon": "workflow",
+      "color": "violet",
+      "repositories": [
+        "CatTargetEncoder",
+        "ClassResampler",
+        "CollinearityCleaner",
+        "EncoderSelector",
+        "Imputer",
+        "OutlierScaler",
+        "PowerStabilizer"
+      ]
+    },
+    "Applications": {
+      "icon": "layout-grid",
+      "color": "blue",
+      "repositories": [
+        "CodexVault",
+        "Notarium"
+      ]
+    },
+    "Applications/Utilities": {
+      "icon": "wrench",
+      "color": "blue",
+      "repositories": [
+        "BatteryGuard",
+        "CodexMeter",
+        "Longevity",
+        "ThermoSaver"
+      ]
+    },
+    "Extensions": {
+      "icon": "puzzle",
+      "color": "green",
+      "repositories": []
+    },
+    "Extensions/Firefox": {
+      "icon": "globe",
+      "color": "green",
+      "repositories": []
+    },
+    "Extensions/Firefox/Lens": {
+      "icon": "scan-eye",
+      "color": "green",
+      "repositories": [
+        "DownloadLens",
+        "LingoLens",
+        "MoneyLens"
+      ]
+    },
+    "Extensions/Firefox/More Firefox extensions": {
+      "icon": "puzzle",
+      "color": "green",
+      "repositories": [
+        "FluidPilot",
+        "OnetPostCompanion",
+        "cinema-favourite-seats"
+      ]
+    },
+    "Extensions/VS Code": {
+      "icon": "code-xml",
+      "color": "green",
+      "repositories": [
+        "python-project-creator"
+      ]
+    },
+    "Extensions/Codex": {
+      "icon": "bot",
+      "color": "green",
+      "repositories": [
+        "word-live"
+      ]
+    },
+    "Extensions/Terminal": {
+      "icon": "square-terminal",
+      "color": "green",
+      "repositories": [
+        "terminal-command-tools"
+      ]
+    },
+    "Extensions/Windhawk": {
+      "icon": "wind",
+      "color": "green",
+      "repositories": [
+        "TaskbarSplit"
+      ]
+    },
+    "Extensions/Windows Explorer": {
+      "icon": "folder-open",
+      "color": "green",
+      "repositories": [
+        "RightClickWebSearch"
+      ]
+    },
+    "Extensions/AutoHotkey": {
+      "icon": "keyboard",
+      "color": "green",
+      "repositories": [
+        "AHKSymbolsAndSnippets"
+      ]
+    },
+    "VST Workstation": {
+      "icon": "music",
+      "color": "orange",
+      "repositories": [
+        "MidiPatchline"
+      ]
+    },
+    "Fixes & Contributions": {
+      "icon": "wrench",
+      "color": "pink",
+      "repositories": []
+    },
+    "Fixes & Contributions/Bug fixes": {
+      "icon": "bug",
+      "color": "pink",
+      "repositories": [
+        "altgr-fix",
+        "taskbar-thermals-fix"
+      ]
+    },
+    "Fixes & Contributions/Modified applications": {
+      "icon": "folder-code",
+      "color": "pink",
+      "repositories": [
+        "Clipcat"
+      ]
+    },
+    "Fixes & Contributions/Open source contributions": {
+      "icon": "git-pull-request",
+      "color": "pink",
+      "repositories": [
+        "WindhawkMods",
+        "clipcat-windows"
+      ]
+    },
+    "Research": {
+      "icon": "flask-conical",
+      "color": "yellow",
+      "repositories": []
+    },
+    "Research/Human–Agent Collaboration": {
+      "icon": "users",
+      "color": "yellow",
+      "repositories": [
+        "human-agent-collaboration"
+      ]
+    },
+    "Resources": {
+      "icon": "library",
+      "color": "cyan",
+      "repositories": [
+        "artllex"
+      ]
+    }
+  }
+}
