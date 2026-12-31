@@ -80,7 +80,8 @@
       "repositories": [
         "DownloadLens",
         "LingoLens",
-        "MoneyLens"
+        "MoneyLens",
+        "RepoLens"
       ]
     },
     "Extensions/Firefox/More Firefox extensions": {
